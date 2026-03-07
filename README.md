@@ -1,6 +1,6 @@
 # NoxOS — Public Landing Page
 
-The official public-facing website for [NoxOS](https://github.com/Nox-OS), a self-hosted personal cloud platform forked and adapted from [CasaOS](https://github.com/IceWhaleTech/CasaOS).
+The official public-facing website for [NoxOS](https://github.com/Nox-OS), a self-hosted personal cloud platform forked and adapted from [NoxOS](https://github.com/Nox-OS/NoxOS).
 
 ---
 
@@ -8,7 +8,7 @@ The official public-facing website for [NoxOS](https://github.com/Nox-OS), a sel
 
 NoxOS is an open-source, self-hosted personal cloud OS designed for privacy, simplicity, and community-driven development. It runs on your own hardware — no subscriptions, no third-party cloud, no tracking.
 
-It is built on top of CasaOS with renamed components, an updated UI, and NoxOS-specific improvements aligned with a clean, modular microservice architecture.
+It is built on top of NoxOS with renamed components, an updated UI, and NoxOS-specific improvements aligned with a clean, modular microservice architecture.
 
 ### Core Repositories
 
