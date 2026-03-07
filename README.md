@@ -59,7 +59,7 @@ npx serve .
 python3 -m http.server 8080
 ```
 
-> The logo is referenced from `../.github/profile/logo/noxos-logo.PNG`. If serving this page outside of the NexOS monorepo, copy the logo into `public-page/` and update the `src` paths in `index.html` accordingly.
+> The logo (`noxos-logo.PNG`) is included directly in this repository.
 
 ---
 
