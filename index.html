@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NoxOS - Self-Hosted Personal Cloud</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <div class="nav-brand">
+        <img src="../.github/profile/logo/noxos-logo.PNG" alt="NoxOS Logo" class="nav-logo" />
+        <span class="nav-name">NoxOS</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#repos">Repositories</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="https://github.com/Nox-OS" target="_blank" class="btn-outline">GitHub</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle navigation">&#9776;</button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-glow hero-glow--left"></div>
+    <div class="hero-glow hero-glow--right"></div>
+    <div class="hero-content">
+      <img src="../.github/profile/logo/noxos-logo.PNG" alt="NoxOS" class="hero-logo" />
+      <h1 class="hero-title">Your Cloud.<br /><span class="gradient-text">Your Rules.</span></h1>
+      <p class="hero-sub">NoxOS is an open-source, self-hosted personal cloud platform — privacy-first, community-driven, and built for everyone.</p>
+      <div class="hero-cta">
+        <a href="#install" class="btn-primary">Get Started</a>
+        <a href="https://github.com/Nox-OS" target="_blank" class="btn-ghost">View on GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="section" id="features">
+    <div class="container">
+      <h2 class="section-title">Why NoxOS?</h2>
+      <p class="section-sub">Everything you need to run your own cloud, without giving up control.</p>
+      <div class="features-grid">
+
+        <div class="feature-card">
+          <div class="feature-icon">&#127968;</div>
+          <h3>Self-Hosted</h3>
+          <p>Run NoxOS on your own hardware. Your data stays on your machine — no subscriptions, no tracking, no third parties.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">&#128230;</div>
+          <h3>App Management</h3>
+          <p>Install, update, and manage self-hosted apps through a clean interface. Docker-powered with a built-in app store.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">&#128101;</div>
+          <h3>Multi-User</h3>
+          <p>Full user authentication and profile management so your whole household or team can have their own accounts.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">&#128268;</div>
+          <h3>API-First</h3>
+          <p>Every service exposes a clean REST API. Automate and extend NoxOS with integrations, scripts, or your own tools.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">&#128190;</div>
+          <h3>Local Storage</h3>
+          <p>Manage disks, partitions, and file storage directly from the dashboard. Your data, organized your way.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">&#128241;</div>
+          <h3>Modern UI</h3>
+          <p>A refreshed web interface with a focus on simplicity and usability — accessible from any device on your network.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- REPOS -->
+  <section class="section section--dark" id="repos">
+    <div class="container">
+      <h2 class="section-title">Core Repositories</h2>
+      <p class="section-sub">NoxOS is built from modular, independently versioned services.</p>
+      <div class="repos-grid">
+
+        <a class="repo-card" href="https://github.com/Nox-OS/NoxOS-Core" target="_blank">
+          <div class="repo-card__header">
+            <span class="repo-icon">&#9881;</span>
+            <span class="repo-tag">Core</span>
+          </div>
+          <h3>NoxOS-Core</h3>
+          <p>Main platform and system integration. The heart of NoxOS.</p>
+        </a>
+
+        <a class="repo-card" href="https://github.com/Nox-OS/NoxOS-UI" target="_blank">
+          <div class="repo-card__header">
+            <span class="repo-icon">&#128421;</span>
+            <span class="repo-tag">Frontend</span>
+          </div>
+          <h3>NoxOS-UI</h3>
+          <p>Web interface for managing apps and system features.</p>
+        </a>
+
+        <a class="repo-card" href="https://github.com/Nox-OS/NoxOS-AppManagement" target="_blank">
+          <div class="repo-card__header">
+            <span class="repo-icon">&#128230;</span>
+            <span class="repo-tag">Service</span>
+          </div>
+          <h3>NoxOS-AppManagement</h3>
+          <p>App lifecycle management — install, start, stop, update.</p>
+        </a>
+
+        <a class="repo-card" href="https://github.com/Nox-OS/NoxOS-AppStore" target="_blank">
+          <div class="repo-card__header">
+            <span class="repo-icon">&#128250;</span>
+            <span class="repo-tag">Store</span>
+          </div>
+          <h3>NoxOS-AppStore</h3>
+          <p>App store definitions and catalog for one-click installs.</p>
+        </a>
+
+        <a class="repo-card" href="https://github.com/Nox-OS/NoxOS-Gateway" target="_blank">
+          <div class="repo-card__header">
+            <span class="repo-icon">&#127760;</span>
+            <span class="repo-tag">Network</span>
+          </div>
+          <h3>NoxOS-Gateway</h3>
+          <p>API gateway and service routing for all NoxOS microservices.</p>
+        </a>
+
+        <a class="repo-card" href="https://github.com/Nox-OS/NoxOS-UserService" target="_blank">
+          <div class="repo-card__header">
+            <span class="repo-icon">&#128100;</span>
+            <span class="repo-tag">Auth</span>
+          </div>
+          <h3>NoxOS-UserService</h3>
+          <p>User authentication and profile services.</p>
+        </a>
+
+        <a class="repo-card" href="https://github.com/Nox-OS/NoxOS-MessageBus" target="_blank">
+          <div class="repo-card__header">
+            <span class="repo-icon">&#128172;</span>
+            <span class="repo-tag">Messaging</span>
+          </div>
+          <h3>NoxOS-MessageBus</h3>
+          <p>Event and action messaging across all NoxOS services.</p>
+        </a>
+
+        <a class="repo-card" href="https://github.com/Nox-OS/NoxOS-LocalStorage" target="_blank">
+          <div class="repo-card__header">
+            <span class="repo-icon">&#128190;</span>
+            <span class="repo-tag">Storage</span>
+          </div>
+          <h3>NoxOS-LocalStorage</h3>
+          <p>Storage and disk management services.</p>
+        </a>
+
+        <a class="repo-card" href="https://github.com/Nox-OS/NoxOS-CLI" target="_blank">
+          <div class="repo-card__header">
+            <span class="repo-icon">&#62;_</span>
+            <span class="repo-tag">CLI</span>
+          </div>
+          <h3>NoxOS-CLI</h3>
+          <p>CLI tooling for development, testing, and diagnostics.</p>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- INSTALL -->
+  <section class="section" id="install">
+    <div class="container">
+      <h2 class="section-title">Get Started</h2>
+      <p class="section-sub">Install NoxOS on any Linux machine in seconds.</p>
+      <div class="install-box">
+        <div class="install-step">
+          <span class="step-num">1</span>
+          <div>
+            <h4>Run the installer</h4>
+            <div class="code-block">
+              <code>curl -fsSL https://get.noxos.io | bash</code>
+              <button class="copy-btn" data-code="curl -fsSL https://get.noxos.io | bash" title="Copy">&#128203;</button>
+            </div>
+          </div>
+        </div>
+        <div class="install-step">
+          <span class="step-num">2</span>
+          <div>
+            <h4>Open your browser</h4>
+            <p class="install-note">Navigate to <code>http://&lt;your-device-ip&gt;:80</code> to access the NoxOS dashboard.</p>
+          </div>
+        </div>
+        <div class="install-step">
+          <span class="step-num">3</span>
+          <div>
+            <h4>Create your account</h4>
+            <p class="install-note">Set up your admin account and start installing apps from the built-in app store.</p>
+          </div>
+        </div>
+      </div>
+      <p class="install-requirements">Requires: Linux (Debian, Ubuntu, Arch, or Raspbian) &bull; Docker &bull; 1GB RAM minimum</p>
+    </div>
+  </section>
+
+  <!-- COMMUNITY -->
+  <section class="section section--dark">
+    <div class="container container--narrow">
+      <h2 class="section-title">Open Source &amp; Community-Driven</h2>
+      <p class="section-sub">NoxOS is built in the open. Every issue, PR, and idea is welcome. Join us and help shape the future of self-hosting.</p>
+      <div class="community-cta">
+        <a href="https://github.com/Nox-OS" target="_blank" class="btn-primary">Browse the Org</a>
+        <a href="https://github.com/Nox-OS/NoxOS-Core/issues" target="_blank" class="btn-ghost">Open an Issue</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="../.github/profile/logo/noxos-logo.PNG" alt="NoxOS" class="footer-logo" />
+        <span>NoxOS</span>
+      </div>
+      <p class="footer-copy">Forked from <a href="https://github.com/IceWhaleTech/CasaOS" target="_blank">CasaOS</a> &mdash; modified and maintained by the NoxOS community.</p>
+      <div class="footer-links">
+        <a href="https://github.com/Nox-OS" target="_blank">GitHub</a>
+        <a href="https://github.com/Nox-OS/NoxOS-Core/issues" target="_blank">Issues</a>
+        <a href="https://github.com/Nox-OS/NoxOS-Core/blob/main/LICENSE" target="_blank">License</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
