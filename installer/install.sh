@@ -36,7 +36,7 @@ components=(
   "NoxOS-LocalStorage:noxos-local-storage"
   "NoxOS-MessageBus:noxos-message-bus"
   "NoxOS-AppManagement:noxos-app-management"
-  "NoxOS:noxos"
+  "NoxOS-Core:noxos"
 )
 
 get_tag() {
