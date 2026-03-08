@@ -1,6 +1,6 @@
 # NoxOS — Public Landing Page
 
-The official public-facing website for [NoxOS](https://github.com/Nox-OS), a self-hosted personal cloud platform forked and adapted from [NoxOS](https://github.com/Nox-OS/NoxOS).
+The official public-facing website for [NoxOS](https://github.com/Nox-OS), a self-hosted personal cloud platform forked and adapted from [NoxOS-Core](https://github.com/Nox-OS/NoxOS-Core).
 
 ---
 
