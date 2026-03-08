@@ -10,7 +10,7 @@ else
   SUDO=""
 fi
 
-ORG="${NOXOS_GH_ORG:-Nox-OS}"
+ORG="${NOXOS_GH_ORG:-NoxOS-org}"
 VERSION="${NOXOS_VERSION:-latest}" # e.g. v0.4.5 or "latest"
 TMP_DIR="$(mktemp -d)"
 trap 'rm -rf "${TMP_DIR}"' EXIT

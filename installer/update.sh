@@ -9,6 +9,6 @@ else
   if [[ -f "${SCRIPT_DIR}/install.sh" ]]; then
     bash "${SCRIPT_DIR}/install.sh"
   else
-    bash -c "$(curl -fsSL https://raw.githubusercontent.com/Nox-OS/get/main/install.sh)"
+    bash -c "$(curl -fsSL https://raw.githubusercontent.com/NoxOS-org/public-page/main/installer/install.sh)"
   fi
 fi
